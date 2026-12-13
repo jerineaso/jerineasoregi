@@ -50,7 +50,7 @@ export default function Home({ years }) {
           ))}
         </ul>
 
-        <p className="fs-14 looking_for">{profile.lookingFor}</p>
+        {/* <p className="fs-14 looking_for mt-3">{profile.lookingFor}</p> */}
       </main>
 
       <section className="skillset my-4">
