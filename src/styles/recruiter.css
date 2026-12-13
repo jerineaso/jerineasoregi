@@ -1,0 +1,280 @@
+.hero_location {
+    color: #7c7c7c;
+    margin: 0;
+}
+
+.hero_cta .btn {
+    border-radius: 12px;
+}
+
+.hero_cta .btn-outline-light:hover {
+    color: #111;
+}
+
+/* Headline numbers */
+.stats_row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 28px 0 0;
+}
+
+.stat {
+    background-color: #343639;
+    border-radius: 12px;
+    padding: 12px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.stat_value {
+    color: #26ea69;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.stat_label {
+    color: #a0a0a0;
+    line-height: 1.3;
+}
+
+@media (max-width: 575px) {
+    .stats_row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.looking_for {
+    color: #7c7c7c;
+    margin-top: 20px;
+}
+
+/* Grouped skills */
+.skill_group {
+    margin-bottom: 6px;
+}
+
+.skill_group_title {
+    color: #6f6f6f;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 12px 0 4px 5px;
+}
+
+.skillset ul[role='list'] {
+    justify-content: flex-start;
+}
+
+/* ---------- Multi-page layout ---------- */
+
+/* Sidebar now has 7 icons, so give it more room. */
+aside .menu_list {
+    height: 380px;
+}
+
+@media (max-width: 992px) {
+    aside .menu_list {
+        width: 340px;
+        height: 60px;
+    }
+}
+
+/* Each route fades in when it mounts (App keys the wrapper by path). */
+.page {
+    animation: pageIn 0.35s ease-out both;
+}
+
+@keyframes pageIn {
+    from {
+        opacity: 0;
+        translate: 0 10px;
+    }
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page {
+        animation: none;
+    }
+}
+
+.page_hero header {
+    margin-top: 130px;
+}
+
+.page_section {
+    margin-top: 130px;
+    padding-bottom: 40px;
+}
+
+@media (max-width: 992px) {
+    .page_hero header {
+        margin-top: 50px;
+    }
+
+    .page_section {
+        margin-top: 50px;
+    }
+}
+
+.page_title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.page_lead {
+    color: #7c7c7c;
+    margin-bottom: 20px;
+}
+
+.page_text {
+    color: #cfcfcf;
+    line-height: 1.65;
+    margin-bottom: 14px;
+}
+
+.block_title {
+    font-weight: 600;
+    margin: 28px 0 10px;
+}
+
+.back_link {
+    display: inline-block;
+    color: #7c7c7c;
+    margin-bottom: 14px;
+}
+
+.back_link:hover {
+    color: #fff;
+}
+
+/* Cards that show details rather than link somewhere */
+.info_card:hover {
+    transform: none;
+}
+
+.info_row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 8px 0;
+    border-bottom: 1px solid #2c2d30;
+}
+
+.info_row:last-child {
+    border-bottom: 0;
+}
+
+.info_row a {
+    color: #fff;
+    text-align: right;
+    word-break: break-all;
+}
+
+.info_row a:hover {
+    color: #26ea69;
+}
+
+/* Tiles: explore links, principles, achievements */
+.tiles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+@media (max-width: 575px) {
+    .tiles {
+        grid-template-columns: 1fr;
+    }
+}
+
+.tile {
+    background-color: #343639;
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #fff;
+    transition: transform 0.2s ease-in-out;
+}
+
+a.tile:hover {
+    transform: translateY(-2%);
+    color: #fff;
+}
+
+.tile_head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tile_arrow {
+    margin-left: auto;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+a.tile:hover .tile_arrow {
+    opacity: 1;
+}
+
+.tile_text {
+    color: #a0a0a0;
+    line-height: 1.5;
+}
+
+/* Tags */
+.tag_list {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+    gap: 6px;
+}
+
+.tag {
+    background-color: #2a2b2e;
+    color: #cfcfcf;
+    border-radius: 20px;
+    padding: 2px 10px;
+    border: 1px solid #44464a;
+}
+
+/* Project cards and detail page */
+.project_card .card-img-top {
+    height: 160px;
+}
+
+.detail_img {
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 16px 0 4px;
+}
+
+.detail_facts {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.highlights {
+    color: #cfcfcf;
+    line-height: 1.7;
+    padding-left: 20px;
+}
+
+.hero_cta .btn i {
+    margin-left: 4px;
+}
