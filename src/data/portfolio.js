@@ -8,7 +8,7 @@ export const profile = {
   startLabel: 'Aug 2022',
   email: 'jerin.easo.20@gmail.com',
   emailSubject: 'Frontend Opportunity for Jerin',
-  resumePath: 'src/assets/pdf/Jerin_Easo_Regi_Resume.pdf',
+  resumePath: 'pdf/Jerin_Easo_Regi_Resume.pdf',
   oldPortfolioUrl: 'https://jerineaso.github.io/portfolio/',
   availability: 'Available for hire.',
   contactBlurb:
@@ -201,7 +201,7 @@ export const projects = [
       'Smoother mobile navigation for community updates',
     ],
     role: 'Built the website for a client.',
-    image: 'src/assets/images/church.png',
+    image: 'images/church.png',
     imageAlt: 'Church website preview',
   },
   {
@@ -222,7 +222,7 @@ export const projects = [
       'Visual narrative for a new airline concept',
     ],
     role: 'Built the landing page.',
-    image: 'src/assets/images/air_kerala.png',
+    image: 'images/air_kerala.png',
     imageAlt: 'Air kerala website preview',
   },
 ];
